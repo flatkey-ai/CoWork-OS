@@ -576,6 +576,26 @@ export const CUSTOM_PROVIDER_CATALOG: ProviderCatalogEntry[] = [
     description: "OpenAI-compatible API for open-weight models, including uncensored variants.",
   },
   {
+    id: "flatkey",
+    name: "Flatkey",
+    compatibility: "openai",
+    baseUrl: "https://router.flatkey.ai/v1",
+    defaultModel: "deepseek-v4-1-flash-1214",
+    knownModels: [
+      "deepseek-v4-1-flash-1214",
+      "deepseek-v4-pro",
+      "qwen4-max",
+      "qwen3.8-max",
+      "glm-5.3",
+      "kimi-k3.1-pro",
+    ],
+    apiKeyLabel: "Flatkey API Key",
+    apiKeyPlaceholder: "sk-...",
+    apiKeyUrl: "https://console.flatkey.ai/keys",
+    description:
+      "OpenAI-compatible API for DeepSeek, Qwen, GLM, Kimi and other models under one key.",
+  },
+  {
     id: "kimi-code",
     name: "Kimi Code",
     compatibility: "openai",
